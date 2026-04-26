@@ -1,0 +1,7 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #07080a; color: #e8edf2; font-family: 'Syne', sans-serif; }
+input:focus { outline: none; border-color: #00e5a0 !important; }
+input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.fade-in { animation: fadeIn .3s ease; }
